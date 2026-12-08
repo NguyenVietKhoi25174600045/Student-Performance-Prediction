@@ -30,13 +30,16 @@ Open University Learning Analytics Dataset (OULAD).
 - Mốc quan sát: Ngày 152
 - Train/Validation/Test: 70/15/15
 
-Nguồn dữ liệu:
-https://analyse.kmi.open.ac.uk/open_dataset
+Nguồn dữ liệu chính thức:
+https://research.stem.open.ac.uk/ouanalyse/dataset/
 
-Tài liệu gốc:
+Nguồn tải dữ liệu thay thế (UCI Machine Learning Repository):
+https://archive.ics.uci.edu/dataset/349/open+university+learning+analytics+dataset
+
+Bài báo khoa học gốc:
 https://doi.org/10.1038/sdata.2017.171
 
-Giấy phép dữ liệu: CC BY 4.0.
+Giấy phép dữ liệu: CC BY 4.0
 https://creativecommons.org/licenses/by/4.0/
 
 Dữ liệu đã được nhóm lọc, tích hợp và xây dựng
