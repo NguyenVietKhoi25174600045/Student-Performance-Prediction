@@ -1,0 +1,476 @@
+{
+  "n_rows": 875,
+  "n_cols": 25,
+  "describe": {
+    "num_of_prev_attempts": {
+      "count": 875.0,
+      "mean": 0.12,
+      "std": 0.43,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 4.0,
+      "skew": 4.26,
+      "missing": 0
+    },
+    "studied_credits": {
+      "count": 875.0,
+      "mean": 75.39,
+      "std": 29.64,
+      "min": 60.0,
+      "25%": 60.0,
+      "50%": 60.0,
+      "75%": 60.0,
+      "max": 300.0,
+      "skew": 2.08,
+      "missing": 0
+    },
+    "TMA1_score": {
+      "count": 870.0,
+      "mean": 59.84,
+      "std": 48.48,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 100.0,
+      "75%": 100.0,
+      "max": 100.0,
+      "skew": -0.39,
+      "missing": 5
+    },
+    "TMA2_score": {
+      "count": 873.0,
+      "mean": 69.22,
+      "std": 13.05,
+      "min": 35.0,
+      "25%": 60.0,
+      "50%": 70.0,
+      "75%": 80.0,
+      "max": 100.0,
+      "skew": -0.16,
+      "missing": 2
+    },
+    "TMA3_score": {
+      "count": 871.0,
+      "mean": 67.94,
+      "std": 12.82,
+      "min": 28.0,
+      "25%": 60.0,
+      "50%": 69.0,
+      "75%": 77.0,
+      "max": 99.0,
+      "skew": -0.38,
+      "missing": 4
+    },
+    "TMA4_score": {
+      "count": 687.0,
+      "mean": 68.22,
+      "std": 13.45,
+      "min": 25.0,
+      "25%": 60.0,
+      "50%": 68.0,
+      "75%": 78.0,
+      "max": 98.0,
+      "skew": -0.34,
+      "missing": 188
+    },
+    "prior_TMA_mean": {
+      "count": 875.0,
+      "mean": 66.08,
+      "std": 15.62,
+      "min": 26.0,
+      "25%": 53.58,
+      "50%": 68.5,
+      "75%": 79.0,
+      "max": 96.75,
+      "skew": -0.32,
+      "missing": 0
+    },
+    "prior_TMA_count": {
+      "count": 875.0,
+      "mean": 3.77,
+      "std": 0.43,
+      "min": 2.0,
+      "25%": 4.0,
+      "50%": 4.0,
+      "75%": 4.0,
+      "max": 4.0,
+      "skew": -1.51,
+      "missing": 0
+    },
+    "prior_TMA_std": {
+      "count": 875.0,
+      "mean": 24.6,
+      "std": 10.7,
+      "min": 1.53,
+      "25%": 15.79,
+      "50%": 23.1,
+      "75%": 33.48,
+      "max": 52.89,
+      "skew": 0.16,
+      "missing": 0
+    },
+    "total_clicks_pre_TMA5": {
+      "count": 875.0,
+      "mean": 802.81,
+      "std": 692.78,
+      "min": 0.0,
+      "25%": 321.0,
+      "50%": 664.0,
+      "75%": 1056.0,
+      "max": 6479.0,
+      "skew": 2.4,
+      "missing": 0
+    },
+    "active_days_pre_TMA5": {
+      "count": 875.0,
+      "mean": 38.24,
+      "std": 25.59,
+      "min": 0.0,
+      "25%": 20.0,
+      "50%": 32.0,
+      "75%": 51.0,
+      "max": 162.0,
+      "skew": 1.43,
+      "missing": 0
+    },
+    "active_sites_pre_TMA5": {
+      "count": 875.0,
+      "mean": 55.99,
+      "std": 22.64,
+      "min": 0.0,
+      "25%": 40.5,
+      "50%": 59.0,
+      "75%": 73.0,
+      "max": 114.0,
+      "skew": -0.21,
+      "missing": 0
+    },
+    "vle_records_pre_TMA5": {
+      "count": 875.0,
+      "mean": 211.6,
+      "std": 145.97,
+      "min": 0.0,
+      "25%": 107.0,
+      "50%": 187.0,
+      "75%": 273.0,
+      "max": 1005.0,
+      "skew": 1.59,
+      "missing": 0
+    },
+    "TMA1_score_missing": {
+      "count": 875.0,
+      "mean": 0.01,
+      "std": 0.08,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0,
+      "skew": 13.14,
+      "missing": 0
+    },
+    "TMA2_score_missing": {
+      "count": 875.0,
+      "mean": 0.0,
+      "std": 0.05,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0,
+      "skew": 20.88,
+      "missing": 0
+    },
+    "TMA3_score_missing": {
+      "count": 875.0,
+      "mean": 0.0,
+      "std": 0.07,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0,
+      "skew": 14.71,
+      "missing": 0
+    },
+    "TMA4_score_missing": {
+      "count": 875.0,
+      "mean": 0.21,
+      "std": 0.41,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0,
+      "skew": 1.39,
+      "missing": 0
+    },
+    "TMA5_score": {
+      "count": 875.0,
+      "mean": 69.4,
+      "std": 14.17,
+      "min": 0.0,
+      "25%": 60.0,
+      "50%": 70.0,
+      "75%": 80.0,
+      "max": 100.0,
+      "skew": -0.46,
+      "missing": 0
+    }
+  },
+  "missing_total": {
+    "TMA1_score": 5,
+    "TMA2_score": 2,
+    "TMA3_score": 4,
+    "TMA4_score": 188
+  },
+  "categorical": {
+    "gender": {
+      "F": 772,
+      "M": 103
+    },
+    "region": {
+      "Wales": 102,
+      "Scotland": 100,
+      "East Anglian Region": 85,
+      "Ireland": 82,
+      "South Region": 69,
+      "Yorkshire Region": 68,
+      "London Region": 63,
+      "East Midlands Region": 61,
+      "South East Region": 58,
+      "North Western Region": 57,
+      "West Midlands Region": 54,
+      "South West Region": 53,
+      "North Region": 23
+    },
+    "highest_education": {
+      "A Level or Equivalent": 399,
+      "Lower Than A Level": 334,
+      "HE Qualification": 131,
+      "No Formal quals": 7,
+      "Post Graduate Qualification": 4
+    },
+    "imd_band": {
+      "20-30%": 114,
+      "0-10%": 101,
+      "10-20": 99,
+      "30-40%": 96,
+      "50-60%": 93,
+      "40-50%": 88,
+      "60-70%": 83,
+      "80-90%": 72,
+      "90-100%": 62,
+      "70-80%": 60,
+      "Unknown": 7
+    },
+    "age_band": {
+      "0-35": 534,
+      "35-55": 339,
+      "55<=": 2
+    },
+    "disability": {
+      "N": 816,
+      "Y": 59
+    }
+  },
+  "target": {
+    "mean": 69.39885714285714,
+    "median": 70.0,
+    "std": 14.168881640072,
+    "min": 0.0,
+    "max": 100.0,
+    "q1": 60.0,
+    "q3": 80.0,
+    "skew": -0.4641074654931151,
+    "kurtosis": 0.4470906121964493,
+    "n_zero": 1,
+    "n_100": 1,
+    "n_below_40": 22,
+    "n_ge_80": 229,
+    "shapiro_p": 2.735431418108075e-08,
+    "iqr_lower": 30.0,
+    "iqr_upper": 110.0,
+    "n_outliers": 4
+  },
+  "edu": {
+    "No Formal quals": {
+      "n": 7,
+      "median": 67.0,
+      "mean": 65.14285714285714
+    },
+    "Lower Than A Level": {
+      "n": 334,
+      "median": 68.0,
+      "mean": 67.19461077844312
+    },
+    "A Level or Equivalent": {
+      "n": 399,
+      "median": 70.0,
+      "mean": 69.84962406015038
+    },
+    "HE Qualification": {
+      "n": 131,
+      "median": 75.0,
+      "mean": 73.70229007633588
+    },
+    "Post Graduate Qualification": {
+      "n": 4,
+      "median": 79.0,
+      "mean": 75.0
+    }
+  },
+  "edu_kruskal_p": 0.00012081173598280941,
+  "age": {
+    "0-35": {
+      "n": 534,
+      "median": 70.0,
+      "mean": 68.87265917602996
+    },
+    "35-55": {
+      "n": 339,
+      "median": 70.0,
+      "mean": 70.17994100294985
+    },
+    "55<=": {
+      "n": 2,
+      "median": 77.5,
+      "mean": 77.5
+    }
+  },
+  "age_kruskal_p": 0.22876240136019607,
+  "tma1": {
+    "share_100": 0.5862068965517241,
+    "share_0_to_5": 0.40344827586206894,
+    "share_binary_like": 0.9896551724137931,
+    "std": 48.47899219952726
+  },
+  "avg_vs_target": {
+    "n": 875,
+    "pearson": 0.6777258745134309,
+    "spearman": 0.669563252598092
+  },
+  "clicks_vs_target": {
+    "pearson_raw": 0.1900507614098006,
+    "spearman": 0.24189590214719678,
+    "pearson_log": 0.24944134053119668,
+    "clicks_median": 664.0,
+    "clicks_mean": 802.8148571428571,
+    "clicks_max": 6479.0,
+    "clicks_skew": 2.401905975120045,
+    "n_zero_clicks": 2
+  },
+  "corr_with_target": {
+    "TMA4_score": 0.703,
+    "avg_tma_prev": 0.678,
+    "TMA3_score": 0.616,
+    "TMA2_score": 0.462,
+    "active_sites_pre_TMA5": 0.236,
+    "active_days_pre_TMA5": 0.204,
+    "vle_records_pre_TMA5": 0.19,
+    "total_clicks_pre_TMA5": 0.19,
+    "studied_credits": 0.047,
+    "num_of_prev_attempts": -0.015,
+    "TMA1_score": -0.02
+  },
+  "imd": {
+    "0-10%": {
+      "n": 101,
+      "median": 66.0
+    },
+    "10-20": {
+      "n": 99,
+      "median": 66.0
+    },
+    "20-30%": {
+      "n": 114,
+      "median": 70.0
+    },
+    "30-40%": {
+      "n": 96,
+      "median": 69.5
+    },
+    "40-50%": {
+      "n": 88,
+      "median": 71.0
+    },
+    "50-60%": {
+      "n": 93,
+      "median": 73.0
+    },
+    "60-70%": {
+      "n": 83,
+      "median": 70.0
+    },
+    "70-80%": {
+      "n": 60,
+      "median": 72.0
+    },
+    "80-90%": {
+      "n": 72,
+      "median": 74.0
+    },
+    "90-100%": {
+      "n": 62,
+      "median": 74.0
+    }
+  },
+  "imd_kruskal_p": 0.001805531633830533,
+  "imd_missing": 7,
+  "prev_attempts": {
+    "0": {
+      "n": 793,
+      "mean": 69.37831021437579,
+      "median": 70.0
+    },
+    "1": {
+      "n": 62,
+      "mean": 71.06451612903226,
+      "median": 70.0
+    },
+    "≥ 2": {
+      "n": 20,
+      "mean": 65.05,
+      "median": 67.5
+    }
+  },
+  "gender": {
+    "F": {
+      "n": 772,
+      "mean": 69.81735751295336,
+      "median": 70.0
+    },
+    "M": {
+      "n": 103,
+      "mean": 66.2621359223301,
+      "median": 67.0
+    }
+  },
+  "gender_mannwhitney_p": 0.023525063004936394,
+  "disability": {
+    "N": {
+      "n": 816,
+      "mean": 69.54779411764706,
+      "median": 70.0
+    },
+    "Y": {
+      "n": 59,
+      "mean": 67.33898305084746,
+      "median": 66.0
+    }
+  },
+  "disability_mannwhitney_p": 0.14283422955022163,
+  "region_range": {
+    "min_median": 65.0,
+    "max_median": 80.0
+  },
+  "n_outliers_lt_lower": 4,
+  "n_with_all_prev_tma": 681,
+  "n_missing_tma_prev": {
+    "TMA1_score": 5,
+    "TMA2_score": 2,
+    "TMA3_score": 4,
+    "TMA4_score": 188
+  }
+}

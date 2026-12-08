@@ -1,0 +1,20 @@
+CHUYÊN ĐỀ AI – DỰ ĐOÁN KẾT QUẢ HỌC TẬP SINH VIÊN
+Giải nén Source_code.zip và Dataset.zip vào cùng một thư mục cha.
+Mở thư mục Source_code bằng VS Code; dùng Python 3.13 (môi trường thực nghiệm).
+Trong Terminal tại Source_code, thực hiện:
+    python -m pip install -r requirements.txt
+    python preprocessing_da_sua.py
+    python eda_da_sua_v2.py
+    python train_models_da_sua.py
+    python evaluation_da_sua.py
+
+Nếu chỉ muốn chạy từ dữ liệu đã xử lý, bỏ qua bước preprocessing.
+Mục 3.2.1: lọc BBB–2014J, giới hạn ngày 152, giữ điểm thiếu để Pipeline xử lý.
+Mục 3.2.2: EDA trên Train, chia 875/188/188, random_state=42.
+Mục 3.3: huấn luyện 4 Pipeline, chọn bằng RMSE Validation.
+Phần 4: đánh giá trên Test, không chọn lại mô hình theo Test.
+Thư mục kết quả EDA_ket_qua_moi, Training_ket_qua_moi, Evaluation_ket_qua_moi đã có sẵn kết quả tham chiếu từ thực nghiệm trước.
+Khi chạy lại, các kết quả trong các thư mục đó sẽ được ghi đè.
+Nếu có cảnh báo phiên bản joblib/scikit-learn, chạy lại train_models_da_sua.py trước evaluation.
+Tập Test không được dùng để điều chỉnh mô hình. Điểm dự đoán không bị cắt về [0,100].
+Mốc ngày nộp chỉ là đại diện cho khả năng sẵn có của điểm, do OULAD thiếu ngày công bố điểm.

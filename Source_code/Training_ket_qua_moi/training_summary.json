@@ -1,0 +1,30 @@
+{
+  "selected_model": "LinearRegression",
+  "parameters": {
+    "Baseline": {
+      "strategy": "mean"
+    },
+    "LinearRegression": {},
+    "DecisionTree": {
+      "max_depth": 5,
+      "min_samples_leaf": 10
+    },
+    "RandomForest": {
+      "n_estimators": 200,
+      "max_depth": 12,
+      "min_samples_leaf": 2
+    }
+  },
+  "counts": {
+    "train": 875,
+    "validation": 188,
+    "test": 188
+  },
+  "versions": {
+    "python": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+    "sklearn": "1.8.0",
+    "pandas": "2.3.3",
+    "numpy": "2.4.6",
+    "joblib": "1.6.0"
+  }
+}

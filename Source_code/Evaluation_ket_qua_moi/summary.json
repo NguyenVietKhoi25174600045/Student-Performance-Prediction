@@ -1,0 +1,8 @@
+{
+  "selected_model": "LinearRegression",
+  "within5": 0.4574468085106383,
+  "within10": 0.6914893617021277,
+  "over20": 0.05851063829787234,
+  "min_prediction": 44.32084076818937,
+  "max_prediction": 93.45454545454545
+}
